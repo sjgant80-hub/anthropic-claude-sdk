@@ -1,0 +1,34 @@
+{
+  "name": "@ai-native-solutions/anthropic-claude-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sovereign SDK wrapper for Anthropic Claude",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "AI/LLM",
+    "anthropic-claude",
+    "sovereign",
+    "estate",
+    "ai-native-solutions"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/anthropic-claude-sdk.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
